@@ -4,9 +4,9 @@ Native Windows port. Contains no game data — requires your own retail disc.
 
 ### All 63 Missions & Arenas vs Emulator
 
-Each row shows the port, the Flycast emulator running the same disc, and the amplified pixel difference (near-black means identical).
+Each scene shows the port, a Flycast replay of the same frame, and the pixel differences amplified 5×. Darker areas indicate a closer match. The two scores are luma SSIM (higher is better) and mean absolute RGB error (lower is better).
 
-<a href="docs/previews/levels-diff.png"><img src="docs/previews/levels-diff.png" width="543" alt="All 63 Missions & Arenas vs Emulator"></a>
+<a href="docs/previews/emulator-comparison.png"><img src="docs/previews/emulator-comparison.png" width="543" alt="All 63 Missions & Arenas vs Emulator"></a>
 
 ## Status
 
