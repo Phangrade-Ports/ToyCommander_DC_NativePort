@@ -12,7 +12,7 @@ Each row shows the port, the Flycast emulator running the same disc, and the amp
 
 | | |
 | :--- | :--- |
-| **Latest Release** | [`v0.1.3-preview`](https://github.com/Phangrade-Ports/ToyCommander_DC_NativePort/releases/tag/v0.1.3-preview) |
+| **Latest Release** | [`v0.1.4-preview`](https://github.com/Phangrade-Ports/ToyCommander_DC_NativePort/releases/tag/v0.1.4-preview) |
 | **Performance** | **60 FPS** across **63/63** missions and arenas |
 | **Online Multiplayer** | **2–4 players** (one per PC) — Main Menu → `ONLINE` → `HOST GAME` / `OPEN ROOMS` |
 | **Supported Discs** | **Europe (PAL)** (`MK-5102050` V1.021). The USA disc (`MK-57020`) is documented but not supported yet — see [US vs EU](docs/US_VS_EU_DIFFERENCES.md). |
